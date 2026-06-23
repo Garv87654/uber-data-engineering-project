@@ -1,0 +1,136 @@
+version: 0.1.1
+default:
+  # Default profile created for data IO access.
+  # Add your credentials for the source you use, and delete the rest.
+  # AWS
+  AWS_ACCESS_KEY_ID: "{{ env_var('AWS_ACCESS_KEY_ID') }}"
+  AWS_SECRET_ACCESS_KEY: "{{ env_var('AWS_SECRET_ACCESS_KEY') }}"
+  AWS_SESSION_TOKEN: session_token (Used to generate Redshift credentials)
+  AWS_REGION: region
+  # Algolia
+  ALGOLIA_APP_ID: app_id
+  ALGOLIA_API_KEY: api_key
+  ALGOLIA_INDEX_NAME: index_name
+  # Airtable
+  AIRTABLE_ACCESS_TOKEN: token
+  # Azure
+  AZURE_CLIENT_ID: "{{ env_var('AZURE_CLIENT_ID') }}"
+  AZURE_CLIENT_SECRET: "{{ env_var('AZURE_CLIENT_SECRET') }}"
+  AZURE_STORAGE_ACCOUNT_NAME: "{{ env_var('AZURE_STORAGE_ACCOUNT_NAME') }}"
+  AZURE_TENANT_ID: "{{ env_var('AZURE_TENANT_ID') }}"
+  # Chroma
+  CHROMA_COLLECTION: collection_name
+  CHROMA_PATH: path
+  # Clickhouse
+  CLICKHOUSE_DATABASE: default
+  CLICKHOUSE_HOST: host.docker.internal
+  CLICKHOUSE_INTERFACE: http
+  CLICKHOUSE_PASSWORD: null
+  CLICKHOUSE_PORT: 8123
+  CLICKHOUSE_USERNAME: null
+  # Druid
+  DRUID_HOST: hostname
+  DRUID_PASSWORD: password
+  DRUID_PATH: /druid/v2/sql/
+  DRUID_PORT: 8082
+  DRUID_SCHEME: http
+  DRUID_USER: user
+  # DuckDB
+  DUCKDB_DATABASE: database
+  DUCKDB_SCHEMA: main
+  # Google
+  GOOGLE_SERVICE_ACC_KEY:
+    type: service_account
+    project_id: "snappy-bucksaw-499512-e0"
+    private_key_id: "277923dbf7f91582bf384bf020eff0a1aef003f2"
+    private_key: "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCoV9pIvYogFXiq\n77rJJ1rn/X7LIHFitrEppiZ4QikiSiI2amAaLGPxTq1jBkeUYc/ZDefgensbcvuh\nXDQs2EBMWUFYU2P41oiTg8/hplBLFQShECoIp2sLZ4h8/xM+UjJ+1DkBiedWYcny\nrt9mJaxCwYoq0IF5WJPHt50ivZOdZo0VnRiGa68GRop7d7fGRXRXMqOvmSdbebNQ\nqBqjuGftglaiYsDctTTUvgawExa1DTqz4JK9vjsCK+lrDSiBx0J5bvfvjRrmgbw5\nbd3SPU3PX8mGN8bRMjDvNttZEy+NacGAHx72golAn1CZF4Ly/ooSrG4aZ/9VVyth\n6MI+0F39AgMBAAECggEADU+xE3+6pycmJ6zAIigfVekjYwV5jHAyGb8pGz5ECWbq\nRfpAXMwgylPJ0w2L5cLxj/y7q/I+FMwRSKTv/Tx2TR3g/w53q8AEWaxvviyL/Hvj\ne1GPY/11B0L/CxSSXXhbb3rxglp4tUm95xeGfl8WkXVuAE0Ex+cbUbdbpgPD4zYN\nVtdZvVYIwbNewiSetxV83Z67Y7gBarCYOg0p7RNe+gYKVNFKfKl1mZAkWxuy092O\nRJ/uoeFDbL9FIMpxwtBkK+0HtJjZ6HtplmccMUXHRwO1/MkOQvhyxNsvSsv9J9al\nnoq1pCvAU7a4tWh+3NfaTZ/cFBsgkCGXvZyw1HyF8QKBgQDas2mpBdSxQxgf6Rx/\nJge1Oi4u+DZzTR7f5UMG8eCPn7m5rBWN4or8/GR70elOsajT9g8hYFPj3wOGA4Wz\n9IRxBmKn3/IFNjt4YgHfp44mIagP9zvP5l7pVQnUKXEJkAwAYihgZoaXLE1YrQw8\ncCbWhKhGzTQPoN3T35+E1DrC9QKBgQDFDcyv+g9AXfIiNUBQNnLriyJCnmcJHyzM\nF8QGc6y/uWavNtpzwFxx+Lg66vBOrug8UHPkEKDBj7BHJP3hpcfag+AX1DtyGZA4\nzSt2l/3le/0dk99qyLyvChgkE+5CjTJGq1sK29O1kvi9NBnAtd7di8kA1CmJmTa/\nnBWpJj8Z6QKBgQDRNPdKPM2tlCUrwW8FIngVIMa1H7PWsFtsin+H0TGjsoOT3c3w\noFmckEP/PloUcVazDJqErwUQ4nEYbZ4k+y8Gf7k4Jb36xlo1Wmu4ayxLxb5jJ3oL\n8q+wPSzdy5baMvWIGF3PecQeML78qO0fk5lTdCsVL48xtAz/dNe/1NUxUQKBgQC8\nERON0IbF0+PIKjKbW5wKmdu04SFNX2eN0hDQZ44z3WrXRu7vEmQokkyiTp/TOLOE\n/PPectA6bDy9ady0g1hegQZbN78UgrlWvNoCccVsRA2rMPpGHBeYp3Wq2SrIcaHO\nOLTHhE5mOUMUsKjzd6CgqUzJcbPDE2thLEKwEUSgIQKBgEn0sMxA/s/a1llz33go\nkpSalIDryqfMH6g9vCFmVQq0z8XpkATxkcDD3LKs2Jl/rQ7vrZhIQ34TftdfNEOW\nyP01DAowRZHY4xL+yPzqGIuxUdKLgIf4NhYSMfCskye6G0ZVHyxmx26CNrSujzU8\nEkhkqZGUmNwdSVe4WMQ6mbYa\n-----END PRIVATE KEY-----\n"
+    client_email: "uber-dataengineering-project@snappy-bucksaw-499512-e0.iam.gserviceaccount.com"
+    auth_uri: "https://accounts.google.com/o/oauth2/auth"
+    token_uri: "https://oauth2.googleapis.com/token"
+    auth_provider_x509_cert_url: "https://www.googleapis.com/robot/v1/metadata/x509/uber-dataengineering-project%40snappy-bucksaw-499512-e0.iam.gserviceaccount.com"
+    client_x509_cert_url: "https://www.googleapis.com/robot/v1/metadata/x509/your_service_account_email"
+  GOOGLE_SERVICE_ACC_KEY_FILEPATH: "/path/to/your/service/account/key.json"
+  GOOGLE_LOCATION: US # Optional
+  # MongoDB
+  # Specify either the connection string or the (host, password, user, port) to connect to MongoDB.
+  MONGODB_CONNECTION_STRING: "mongodb://{username}:{password}@{host}:{port}/"
+  MONGODB_HOST: host
+  MONGODB_PORT: 27017
+  MONGODB_USER: user
+  MONGODB_PASSWORD: password
+  MONGODB_DATABASE: database
+  MONGODB_COLLECTION: collection
+  # MSSQL
+  MSSQL_DATABASE: database
+  MSSQL_SCHEMA: schema
+  MSSQL_DRIVER: "ODBC Driver 18 for SQL Server"
+  MSSQL_HOST: host
+  MSSQL_PASSWORD: password
+  MSSQL_PORT: 1433
+  MSSQL_USER: SA
+  # MySQL
+  MYSQL_DATABASE: database
+  MYSQL_HOST: host
+  MYSQL_PASSWORD: password
+  MYSQL_PORT: 3306
+  MYSQL_USER: root
+  # Pinot
+  PINOT_HOST: hostname
+  PINOT_PASSWORD: password
+  PINOT_PATH: /query/sql
+  PINOT_PORT: 8000
+  PINOT_SCHEME: http
+  PINOT_USER: user
+  # PostgresSQL
+  POSTGRES_CONNECT_TIMEOUT: 10
+  POSTGRES_DBNAME: postgres
+  POSTGRES_SCHEMA: public # Optional
+  POSTGRES_USER: username
+  POSTGRES_PASSWORD: password
+  POSTGRES_HOST: hostname
+  POSTGRES_PORT: 5432
+  # Qdrant
+  QDRANT_COLLECTION: collection
+  QDRANT_PATH: path
+  # Redshift
+  REDSHIFT_SCHEMA: public # Optional
+  REDSHIFT_DBNAME: redshift_db_name
+  REDSHIFT_HOST: redshift_cluster_id.identifier.region.redshift.amazonaws.com
+  REDSHIFT_PORT: 5439
+  REDSHIFT_TEMP_CRED_USER: temp_username
+  REDSHIFT_TEMP_CRED_PASSWORD: temp_password
+  REDSHIFT_DBUSER: redshift_db_user
+  REDSHIFT_CLUSTER_ID: redshift_cluster_id
+  REDSHIFT_IAM_PROFILE: default
+  # Snowflake
+  SNOWFLAKE_USER: username
+  SNOWFLAKE_PASSWORD: password
+  SNOWFLAKE_ACCOUNT: account_id.region
+  SNOWFLAKE_DEFAULT_WH: null                  # Optional default warehouse
+  SNOWFLAKE_DEFAULT_DB: null                  # Optional default database
+  SNOWFLAKE_DEFAULT_SCHEMA: null              # Optional default schema
+  SNOWFLAKE_PRIVATE_KEY_PASSPHRASE: null      # Optional private key passphrase
+  SNOWFLAKE_PRIVATE_KEY_PATH: null            # Optional private key path
+  SNOWFLAKE_ROLE: null                        # Optional role name
+  SNOWFLAKE_TIMEOUT: null                     # Optional timeout in seconds
+  # Trino
+  trino:
+    catalog: postgresql                       # Change this to the catalog of your choice
+    host: 127.0.0.1
+    http_headers:
+      X-Something: 'mage=power'
+    http_scheme: http
+    password: mage1337                        # Optional
+    port: 8080
+    schema: core_data
+    session_properties:                       # Optional
+      acc01.optimize_locality_enabled: false
+      optimize_hash_generation: true
+    source: trino-cli                         # Optional
+    user: admin
+    verify: /path/to/your/ca.crt              # Optional
+  # Weaviate
+  WEAVIATE_ENDPOINT: https://some-endpoint.weaviate.network
+  WEAVIATE_INSTANCE_API_KEY: YOUR-WEAVIATE-API-KEY
+  WEAVIATE_INFERENCE_API_KEY: YOUR-OPENAI-API-KEY
+  WEAVIATE_COLLECTION: collectionn_name
